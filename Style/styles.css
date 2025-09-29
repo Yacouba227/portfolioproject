@@ -28,6 +28,11 @@ body {
   color: var(--text-color);
 }
 
+.container-content{
+  max-width: 1440px;
+  margin: auto;
+}
+
 section {
   min-height: 100vh;
   padding: 10rem 9% 2rem;
@@ -38,6 +43,7 @@ section {
   top: 0;
   left: 0;
   width: 100%;
+  max-width: 1440px;
   padding: 2rem 9%;
   background: var(--bg-color);
   display: flex;
